@@ -1,0 +1,12 @@
+{
+  "name": "design-system-generator",
+  "version": "1.0.0",
+  "description": "Automatically generates a complete DESIGN_SYSTEM.md from any website",
+  "type": "module",
+  "scripts": {
+    "analyze": "node analyze-standalone.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
